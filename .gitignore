@@ -1,0 +1,4 @@
+data/
+outputs/*.pkl
+outputs/*.csv
+data/cic-ids/*.parquet
